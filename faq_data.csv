@@ -1,0 +1,15 @@
+question,answer
+What is AI?,Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems.
+What is machine learning?,Machine learning is a subset of AI that enables systems to automatically learn and improve from experience without being explicitly programmed.
+What is NLP?,Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret, and manipulate human language.
+How does the chatbot work?,The chatbot uses NLP to process user questions, matches them with a FAQ dataset using TF-IDF or BERT, and returns the most relevant answer.
+What is TF-IDF?,TF-IDF stands for Term Frequency-Inverse Document Frequency, a numerical statistic used to reflect how important a word is to a document in a collection.
+What is cosine similarity?,Cosine similarity measures the similarity between two vectors by calculating the cosine of the angle between them.
+What is BERT?,BERT (Bidirectional Encoder Representations from Transformers) is a transformer-based machine learning technique for NLP pre-training.
+How to train the model?,The model is trained by vectorizing the FAQ questions using TF-IDF or BERT embeddings and saving the vectorizer for later use.
+What is Flask?,Flask is a lightweight WSGI web application framework in Python designed to make getting started quick and easy.
+What is Bootstrap?,Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development.
+What is AJAX?,AJAX (Asynchronous JavaScript and XML) is a set of web development techniques using many web technologies on the client side to create asynchronous web applications.
+How to deploy the chatbot?,The chatbot can be deployed on a local server using Flask's built-in server or on platforms like Heroku, AWS, etc.
+What is MySQL?,MySQL is an open-source relational database management system based on SQL.
+What is vectorization?,Vectorization is the process of converting text data into numerical vectors that can be processed by machine learning algorithms.

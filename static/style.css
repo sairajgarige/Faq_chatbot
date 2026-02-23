@@ -1,0 +1,78 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.chat-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.chat-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.chat-window {
+    height: 500px;
+    overflow-y: auto;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: #007bff;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+}
+
+.bot-message {
+    background-color: #e9ecef;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 10px;
+}
+
+#user-input {
+    border-radius: 25px;
+    border: 1px solid #ced4da;
+    padding: 10px 20px;
+}
+
+.btn-send {
+    border-radius: 25px;
+    padding: 10px 20px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+}
+
+.btn-send:hover {
+    background-color: #218838;
+}
+
+.method-selector {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.debug-info {
+    font-size: 0.8em;
+    color: #6c757d;
+    margin-top: 5px;
+}
